@@ -1,0 +1,152 @@
+[     217ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:5174/api/product/list:0
+[     218ms] [ERROR] Failed to fetch products: AxiosError: Request failed with status code 401
+    at settle (http://localhost:5174/node_modules/.vite/deps/axios.js?v=a88605ad:1281:12)
+    at XMLHttpRequest.onloadend (http://localhost:5174/node_modules/.vite/deps/axios.js?v=a88605ad:1638:7)
+    at Axios.request (http://localhost:5174/node_modules/.vite/deps/axios.js?v=a88605ad:2255:41)
+    at async fetchProducts (http://localhost:5174/App.tsx?t=1770879120613:108:29) @ http://localhost:5174/App.tsx?t=1770879120613:110
+[     222ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:5174/api/product/list:0
+[     222ms] [ERROR] Failed to fetch products: AxiosError: Request failed with status code 401
+    at settle (http://localhost:5174/node_modules/.vite/deps/axios.js?v=a88605ad:1281:12)
+    at XMLHttpRequest.onloadend (http://localhost:5174/node_modules/.vite/deps/axios.js?v=a88605ad:1638:7)
+    at Axios.request (http://localhost:5174/node_modules/.vite/deps/axios.js?v=a88605ad:2255:41)
+    at async fetchProducts (http://localhost:5174/App.tsx?t=1770879120613:108:29) @ http://localhost:5174/App.tsx?t=1770879120613:110
+[   25321ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1026 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25321ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1025 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25321ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1024 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25321ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1023 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1022 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1021 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1020 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1019 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1018 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1017 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1016 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1015 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1014 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1013 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1012 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1011 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1010 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1009 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1008 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520
+[   25322ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 1007 
+    at div
+    at div
+    at section
+    at main
+    at div
+    at App (http://localhost:5174/App.tsx?t=1770879120613:75:33) @ http://localhost:5174/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=ab3f15d8:520

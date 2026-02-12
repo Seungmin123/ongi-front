@@ -1,0 +1,2 @@
+[     101ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/components/store/StorePage.tsx?t=1770862830353:0
+[     191ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/components/store/StorePage.tsx?t=1770862852255:0

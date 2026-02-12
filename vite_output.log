@@ -1,0 +1,133 @@
+
+> ongi-front@0.0.0 dev
+> vite --host
+
+Port 5173 is in use, trying another one...
+
+  VITE v5.4.21  ready in 98 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: http://192.168.50.225:5174/
+오후 3:16:17 [vite] Pre-transform error: /Users/leeseumgin/Documents/CODE/ongi-front/App.tsx: Identifier 'Recipe' has already been declared. (50:32)
+
+  48 | } from "./components/ui/sheet";
+  49 | import { useMobile } from "./components/ui/use-mobile";
+> 50 | import { recipeApi, productApi, Recipe } from "./lib/api";
+     |                                 ^
+  51 |
+  52 | // 영양소별 카테고리
+  53 | const nutritionCategories = [
+오후 3:26:53 [vite] Internal server error: /Users/leeseumgin/Documents/CODE/ongi-front/App.tsx: Identifier 'Recipe' has already been declared. (50:32)
+
+  48 | } from "./components/ui/sheet";
+  49 | import { useMobile } from "./components/ui/use-mobile";
+> 50 | import { recipeApi, productApi, Recipe } from "./lib/api";
+     |                                 ^
+  51 |
+  52 | // 영양소별 카테고리
+  53 | const nutritionCategories = [
+  Plugin: vite:react-babel
+  File: /Users/leeseumgin/Documents/CODE/ongi-front/App.tsx:50:32
+  48 |  } from "./components/ui/sheet";
+  49 |  import { useMobile } from "./components/ui/use-mobile";
+  50 |  import { recipeApi, productApi, Recipe } from "./lib/api";
+     |                                  ^
+  51 |  
+  52 |  // 영양소별 카테고리
+      at constructor (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptScopeHandler.declareName (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:4866:21)
+      at TypeScriptParserMixin.declareNameFromIdentifier (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:7567:16)
+      at TypeScriptParserMixin.checkIdentifier (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:7563:12)
+      at TypeScriptParserMixin.checkLVal (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:7500:12)
+      at TypeScriptParserMixin.finishImportSpecifier (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:14266:10)
+      at TypeScriptParserMixin.parseImportSpecifier (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:14419:17)
+      at TypeScriptParserMixin.parseImportSpecifier (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:10148:18)
+      at TypeScriptParserMixin.parseNamedImportSpecifiers (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:14398:36)
+      at TypeScriptParserMixin.parseImportSpecifiersAndAfter (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:14242:37)
+      at TypeScriptParserMixin.parseImport (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:14235:17)
+      at TypeScriptParserMixin.parseImport (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:9353:26)
+      at TypeScriptParserMixin.parseStatementContent (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:12876:27)
+      at TypeScriptParserMixin.parseStatementContent (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:12767:17)
+      at TypeScriptParserMixin.parseModuleItem (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:12744:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:13316:36)
+      at TypeScriptParserMixin.parseBlockBody (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:13309:10)
+      at TypeScriptParserMixin.parseProgram (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:12622:10)
+      at TypeScriptParserMixin.parseTopLevel (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:12612:25)
+      at TypeScriptParserMixin.parse (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:14488:25)
+      at TypeScriptParserMixin.parse (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:10126:18)
+      at parse (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/parser/lib/index.js:14522:38)
+      at parser (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/core/lib/parser/index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/core/lib/transformation/normalize-file.js:64:37)
+      at normalizeFile.next (<anonymous>)
+      at run (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/core/lib/transformation/index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/core/lib/transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/gensync/index.js:261:32)
+      at /Users/leeseumgin/Documents/CODE/ongi-front/node_modules/gensync/index.js:273:13
+      at async.call.result.err.err (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/gensync/index.js:223:11)
+      at /Users/leeseumgin/Documents/CODE/ongi-front/node_modules/gensync/index.js:189:28
+      at /Users/leeseumgin/Documents/CODE/ongi-front/node_modules/@babel/core/lib/gensync-utils/async.js:67:7
+      at /Users/leeseumgin/Documents/CODE/ongi-front/node_modules/gensync/index.js:113:33
+      at step (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/gensync/index.js:287:14)
+      at /Users/leeseumgin/Documents/CODE/ongi-front/node_modules/gensync/index.js:273:13
+      at async.call.result.err.err (/Users/leeseumgin/Documents/CODE/ongi-front/node_modules/gensync/index.js:223:11)
+오후 3:29:38 [vite] page reload components/RecipeDetail.tsx
+오후 3:29:52 [vite] hmr update /components/MyRecipesList.tsx, /styles/globals.css
+오후 3:30:05 [vite] hmr update /components/PopularRecipes.tsx, /styles/globals.css
+오후 3:30:23 [vite] hmr update /components/SavedRecipesList.tsx, /styles/globals.css
+오후 3:30:40 [vite] page reload components/MyRecipes.tsx
+오후 3:30:53 [vite] hmr update /components/SearchPage.tsx, /styles/globals.css
+오후 3:41:50 [vite] hmr update /App.tsx, /styles/globals.css
+오후 3:43:22 [vite] hmr update /App.tsx, /styles/globals.css
+오후 3:43:41 [vite] hmr update /App.tsx, /styles/globals.css
+오후 3:44:47 [vite] hmr update /App.tsx, /styles/globals.css
+오후 3:44:54 [vite] hmr update /App.tsx, /styles/globals.css
+오후 3:45:47 [vite] hmr update /App.tsx, /styles/globals.css
+오후 3:50:34 [vite] hmr update /App.tsx, /styles/globals.css, /components/EmailVerification.tsx, /components/Login.tsx, /components/SignUp.tsx, /components/MyPage.tsx
+오후 3:51:43 [vite] hmr update /App.tsx, /styles/globals.css
+오후 3:52:00 [vite] hmr update /App.tsx, /styles/globals.css
+오후 3:57:08 [vite] hmr update /App.tsx, /styles/globals.css
+오후 3:57:26 [vite] hmr update /App.tsx, /styles/globals.css
+오후 3:57:52 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:00:01 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:00:20 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:00:38 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:04:32 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:04:51 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:05:11 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:05:26 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:07:20 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:08:10 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:13:32 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:13:51 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:15:12 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:15:57 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:19:38 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:23:09 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:30:22 [vite] hmr update /App.tsx, /styles/globals.css, /components/EmailVerification.tsx, /components/Login.tsx, /components/SignUp.tsx, /components/MyPage.tsx
+오후 4:32:24 [vite] hmr update /components/RecipeDetail.tsx, /styles/globals.css
+오후 4:34:53 [vite] hmr update /components/RecipeDetail.tsx, /styles/globals.css
+오후 4:35:14 [vite] hmr update /components/RecipeDetail.tsx, /styles/globals.css
+오후 4:35:29 [vite] hmr update /components/RecipeDetail.tsx, /styles/globals.css
+오후 4:43:51 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:44:10 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:45:01 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:45:58 [vite] hmr update /components/BottomNav.tsx, /styles/globals.css
+오후 4:46:17 [vite] hmr update /components/BottomNav.tsx, /styles/globals.css
+오후 4:47:26 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:49:15 [vite] hmr update /App.tsx, /styles/globals.css
+오후 4:49:30 [vite] hmr update /components/Login.tsx, /styles/globals.css
+오후 4:54:47 [vite] hmr update /App.tsx, /styles/globals.css, /components/EmailVerification.tsx, /components/Login.tsx, /components/SignUp.tsx, /components/MyPage.tsx, /components/RecipeDetail.tsx
+오후 4:55:21 [vite] hmr update /components/FindId.tsx, /styles/globals.css
+오후 4:55:57 [vite] hmr update /components/ResetPassword.tsx, /styles/globals.css
+오후 5:08:01 [vite] hmr update /App.tsx, /styles/globals.css, /components/EmailVerification.tsx, /components/Login.tsx, /components/SignUp.tsx, /components/MyPage.tsx, /components/RecipeDetail.tsx, /components/FindId.tsx, /components/ResetPassword.tsx
+오후 5:10:23 [vite] hmr update /App.tsx, /styles/globals.css, /components/EmailVerification.tsx, /components/Login.tsx, /components/SignUp.tsx, /components/MyPage.tsx, /components/RecipeDetail.tsx, /components/FindId.tsx, /components/ResetPassword.tsx
+오후 5:10:42 [vite] hmr update /App.tsx, /styles/globals.css
+오후 5:18:05 [vite] hmr update /App.tsx, /styles/globals.css
+오후 5:18:51 [vite] hmr update /App.tsx, /styles/globals.css
+오후 5:25:41 [vite] hmr update /App.tsx, /styles/globals.css, /components/EmailVerification.tsx, /components/Login.tsx, /components/SignUp.tsx, /components/MyPage.tsx, /components/RecipeDetail.tsx, /components/FindId.tsx, /components/ResetPassword.tsx
+오후 5:26:01 [vite] hmr update /components/RecipeDetail.tsx, /styles/globals.css
